@@ -37,7 +37,7 @@ This repository compiles a traceable index of his creative trajectory, adaptatio
 - Harry Ransom Center, UT Austin: Ian McEwan Papers biographical sketch — education, family and career chronology. https://research.hrc.utexas.edu/fasearch/pdf/01073.pdf
 - National Book Critics Circle: 2002 Fiction winner, Ian McEwan, Atonement. https://www.bookcritics.org/past-awards/2002/
 - Harry Ransom Center: Ian McEwan papers finding aid — 2011 Jerusalem Prize acceptance record. https://research.hrc.utexas.edu/fasearch/findingaid.cfm?eadid=01073
-- 上海译文出版社 (Shanghai Translation Publishing House): Ian McEwan author profile — education, major works and principal awards. https://www.yiwen.com.cn/writerDetail?id=1009
+- Shanghai Translation Publishing House: Ian McEwan author profile — education, major works and principal awards. https://www.yiwen.com.cn/writerDetail?id=1009
 - Ian McEwan official site: Amsterdam book page — reviews and Booker Prize reception. https://www.ianmcewan.com/books/amsterdam.html
 
 ## Repository Structure
